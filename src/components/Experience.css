@@ -1,0 +1,122 @@
+.experience {
+  position: relative;
+}
+
+.timeline {
+  position: relative;
+  max-width: 800px;
+  margin: 0 auto;
+  padding: 2rem 0;
+}
+
+.timeline::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 20px;
+  height: 100%;
+  width: 2px;
+  background: linear-gradient(to bottom, var(--color-primary), var(--color-secondary));
+  opacity: 0.3;
+}
+
+.timeline-item {
+  position: relative;
+  padding-left: 60px;
+  margin-bottom: 3rem;
+}
+
+.timeline-item:last-child {
+  margin-bottom: 0;
+}
+
+.timeline-dot {
+  position: absolute;
+  top: 10px;
+  left: 14px;
+  width: 14px;
+  height: 14px;
+  border-radius: 50%;
+  background: var(--color-primary-light);
+  box-shadow: 0 0 10px var(--color-primary);
+  z-index: 2;
+}
+
+.timeline-dot::after {
+  content: '';
+  position: absolute;
+  top: -4px;
+  left: -4px;
+  width: 22px;
+  height: 22px;
+  border-radius: 50%;
+  border: 2px solid rgba(199, 125, 255, 0.3);
+  animation: pulse 2s infinite;
+}
+
+@keyframes pulse {
+  0% { transform: scale(1); opacity: 1; }
+  100% { transform: scale(1.5); opacity: 0; }
+}
+
+.timeline-content {
+  padding: 2rem;
+  border-radius: 16px;
+  position: relative;
+  transition: transform 0.3s ease;
+}
+
+.timeline-content:hover {
+  transform: translateX(10px);
+  border-color: rgba(199, 125, 255, 0.3);
+}
+
+.timeline-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 0.5rem;
+  flex-wrap: wrap;
+  gap: 1rem;
+}
+
+.timeline-header h3 {
+  font-size: 1.5rem;
+  color: var(--text-main);
+}
+
+.timeline-period {
+  font-size: 0.9rem;
+  color: var(--color-secondary-light);
+  font-weight: 600;
+  padding: 0.2rem 0.8rem;
+  background: rgba(247, 37, 133, 0.1);
+  border-radius: 50px;
+}
+
+.timeline-role {
+  color: var(--color-primary-light);
+  font-weight: 500;
+  font-family: 'Inter', sans-serif;
+  margin-bottom: 1rem;
+}
+
+.timeline-description {
+  color: var(--text-muted);
+  line-height: 1.6;
+}
+
+@media (max-width: 576px) {
+  .timeline::before {
+    left: 10px;
+  }
+  .timeline-dot {
+    left: 4px;
+  }
+  .timeline-item {
+    padding-left: 40px;
+  }
+  .timeline-content {
+    padding: 1.5rem;
+  }
+}
