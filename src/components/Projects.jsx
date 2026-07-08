@@ -16,7 +16,7 @@ const Projects = () => {
     },
     {
       title: 'Super Computador',
-      description: 'Plataforma de E-learning com suporte a aulas ao vivo, gamificação e analytics avançado para professores e alunos.',
+      description: 'Aplicação web desenvolvida para apresentar informações sobre um supercomputador satélite, destacando suas principais características, aplicações e importância no processamento de grandes volumes de dados. O projeto foi desenvolvido com foco em uma interface moderna, navegação intuitiva e apresentação organizada do conteúdo, proporcionando uma experiência agradável ao usuário.',
       tags: ['JavaScript', 'React'],
       image: '/images/supercomputador.png',
       link: 'https://supercomputador-satelite.netlify.app/', target: '_blank',
@@ -24,7 +24,7 @@ const Projects = () => {
     },
     {
       title: 'Star Wars',
-      description: 'Projeto de e-commerce de produtos de Star Wars, com carrinho de compras e sistema de login. ',  
+      description: 'Aplicação web desenvolvida em React, o projeto permite pesquisar personagens, visualizar detalhes e explorar dados obtidos em tempo real por meio de requisições HTTP. ',  
       tags: ['JavaScript', 'React'],
       image: '/images/starwars.png',
       link: 'https://starwars-projeto.netlify.app/',
@@ -33,7 +33,7 @@ const Projects = () => {
     },
     {
       title: 'Controle Financeiro',
-      description: 'Projeto de e-commerce de produtos de Star Wars, com carrinho de compras e sistema de login. ',  
+      description: 'Aplicação web para gerenciamento financeiro pessoal, com funcionalidades de categorização de despesas e relatórios. ',
       tags: ['JavaScript', 'React'],
       image: '/images/controlefinanceiro.png',
       link: 'https://lfinancecontroll.netlify.app/',
